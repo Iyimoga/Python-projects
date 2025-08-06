@@ -1,0 +1,42 @@
+{
+  "books": {
+    "1": {
+      "book_id": 1,
+      "title": "Introduction to programming using python",
+      "author": "CS50",
+      "isbn": "1736SN7247",
+      "total_copies": 20,
+      "available_copies": 20,
+      "borrowed_by": []
+    }
+  },
+  "members": {
+    "1": {
+      "member_id": 1,
+      "name": "Iyimoga Joseph Nana",
+      "email": "josephiyimoga05@gmail.com",
+      "phone": "09023127393",
+      "borrowed_books": [],
+      "join_date": "2025-07-30"
+    }
+  },
+  "transactions": {
+    "1": {
+      "transaction_id": 1,
+      "member_id": 1,
+      "book_id": 1,
+      "action": "borrow",
+      "date": "2025-07-30 10:06:33"
+    },
+    "2": {
+      "transaction_id": 2,
+      "member_id": 1,
+      "book_id": 1,
+      "action": "return",
+      "date": "2025-07-30 10:09:20"
+    }
+  },
+  "next_book_id": 2,
+  "next_member_id": 2,
+  "next_transaction_id": 3
+}

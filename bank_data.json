@@ -1,0 +1,68 @@
+{
+  "accounts": {
+    "2867386748": {
+      "account_number": "2867386748",
+      "account_holder": "Iyimoa Joseph nana",
+      "account_type": "Savings",
+      "balance": 3000.0,
+      "pin": "2322",
+      "is_active": true,
+      "creation_date": "2025-08-06",
+      "last_activity": "2025-08-06 00:38:18",
+      "transaction_history": [
+        {
+          "transaction_id": "F1WPSVUF",
+          "account_number": "2867386748",
+          "transaction_type": "deposit",
+          "amount": 3000.0,
+          "balance_after": 3000.0,
+          "description": "Initial deposit",
+          "timestamp": "2025-08-06 00:38:18"
+        }
+      ]
+    },
+    "8281234454": {
+      "account_number": "8281234454",
+      "account_holder": "Iyimoga Joseph nana",
+      "account_type": "Savings",
+      "balance": 200.0,
+      "pin": "2322",
+      "is_active": true,
+      "creation_date": "2025-08-06",
+      "last_activity": "2025-08-06 14:49:14",
+      "transaction_history": [
+        {
+          "transaction_id": "FD7DDFEQ",
+          "account_number": "8281234454",
+          "transaction_type": "deposit",
+          "amount": 200.0,
+          "balance_after": 200.0,
+          "description": "Initial deposit",
+          "timestamp": "2025-08-06 14:49:14"
+        }
+      ]
+    },
+    "0161157309": {
+      "account_number": "0161157309",
+      "account_holder": "Iyimoga Joseph Nana",
+      "account_type": "Savings",
+      "balance": 200.0,
+      "pin": "2322",
+      "is_active": true,
+      "creation_date": "2025-08-06",
+      "last_activity": "2025-08-06 15:18:47",
+      "transaction_history": [
+        {
+          "transaction_id": "WDRO0ZJN",
+          "account_number": "0161157309",
+          "transaction_type": "deposit",
+          "amount": 200.0,
+          "balance_after": 200.0,
+          "description": "Initial deposit",
+          "timestamp": "2025-08-06 15:18:47"
+        }
+      ]
+    }
+  },
+  "last_update": "2025-08-06 15:19:34"
+}
